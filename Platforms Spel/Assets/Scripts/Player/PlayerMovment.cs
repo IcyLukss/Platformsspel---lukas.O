@@ -37,7 +37,6 @@ public class PlayerMovment : MonoBehaviour
     void FixedUpdate()
     {
         isGrounded = rb.IsTouching(groundFilter);
-        Debug.Log(isGrounded);
     }
 
     void Move()
