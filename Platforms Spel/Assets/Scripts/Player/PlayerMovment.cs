@@ -5,11 +5,17 @@ public class PlayerMovment : MonoBehaviour
 {
     [SerializeField] float moveSpeed = 3f;
     [SerializeField] float jumpForce = 100f;
+    [SerializeField] float doubleJumpForce = 5f;
+
 
     bool isGrounded;
+
     Rigidbody2D rb;
     Vector2 moveInput;
     [SerializeField] ContactFilter2D groundFilter;
+
+    float currentYVelocity;
+    bool canDoubleJump = false;
    
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -31,6 +37,7 @@ public class PlayerMovment : MonoBehaviour
     void Update()
     {
         Move();
+        currentYVelocity = rb.linearVelocity.y;
     }
 
 
@@ -50,6 +57,26 @@ public class PlayerMovment : MonoBehaviour
         if(isGrounded)
         {
             rb.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
+            canDoubleJump = true;
+        }
+        else if (canDoubleJump)
+        {
+            DoubleJump();
+        }
+        
+    }
+
+    void DoubleJump()
+    {
+        if(currentYVelocity < 0)
+        {
+            rb.AddForce(Vector2.up * (doubleJumpForce - currentYVelocity), ForceMode2D.Impulse);
+            canDoubleJump = false;
+        }
+        else
+        {
+            rb.AddForce(Vector2.up * doubleJumpForce, ForceMode2D.Impulse);
+            canDoubleJump = false;
         }
     }
 

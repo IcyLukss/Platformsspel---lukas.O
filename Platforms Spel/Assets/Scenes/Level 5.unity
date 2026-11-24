@@ -542,7 +542,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -7.6446204, y: -0.6640401, z: -10}
+  m_LocalPosition: {x: -13.275027, y: -0.66516995, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -982,11 +982,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6587962398402392349, guid: 5b60482f193b62e458717310fd4b0450, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -19.91786
+      value: -25.364016
       objectReference: {fileID: 0}
     - target: {fileID: 6587962398402392349, guid: 5b60482f193b62e458717310fd4b0450, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.051412582
+      value: 2.5155702
       objectReference: {fileID: 0}
     - target: {fileID: 6587962398402392349, guid: 5b60482f193b62e458717310fd4b0450, type: 3}
       propertyPath: m_LocalPosition.z
@@ -2040,8 +2040,8 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: -21.975883, y: 7.1202593}
-      - {x: -22.002203, y: -7.176276}
+    - - {x: -28.975883, y: 7.1202593}
+      - {x: -29.002203, y: -7.176276}
       - {x: 30.07014, y: -7.0596533}
       - {x: 30.085205, y: 7.0095425}
   m_UseDelaunayMesh: 1
@@ -2187,11 +2187,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6122833096045476955, guid: 19c96d8e7906f184a83409ec91252fd0, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -19.869608
+      value: -25.315763
       objectReference: {fileID: 0}
     - target: {fileID: 6122833096045476955, guid: 19c96d8e7906f184a83409ec91252fd0, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.1286464
+      value: 1.4383364
       objectReference: {fileID: 0}
     - target: {fileID: 6122833096045476955, guid: 19c96d8e7906f184a83409ec91252fd0, type: 3}
       propertyPath: m_LocalPosition.z
